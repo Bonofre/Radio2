@@ -46,6 +46,3 @@ pip install -r requirements.txt
 export OPENWEATHER_API_KEY=tu_clave
 python app.py
 ```
-
----
-Desarrollado por **Brayan Onofre Calle** · [Portafolio](https://bonofreproyectos.cl)
